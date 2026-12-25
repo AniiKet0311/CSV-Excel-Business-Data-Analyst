@@ -76,3 +76,15 @@ python -m scripts.cli examples/sample_sales.csv --format json --output examples/
 - Business Q&A supports defined question patterns.
 - Predictive forecasting is not included.
 - Results depend on the columns and quality of the supplied dataset.
+
+---
+
+## 🚀 Try the Skill on Agensi
+
+This skill is officially published on Agensi.
+
+**CSV & Excel Business Data Analyst**
+
+Analyze CSV and Excel datasets, identify data quality issues, calculate business metrics, and generate clear business reports using Python.
+
+🔗 **[View and Try the Skill on Agensi](https://www.agensi.io/skills/csv-excel-business-data-analyst)**
