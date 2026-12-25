@@ -1,0 +1,80 @@
+{
+  "file_name": "sample_sales.csv",
+  "rows": 10,
+  "columns": 7,
+  "column_names": [
+    "Order ID",
+    "Order Date",
+    "Product",
+    "Category",
+    "Region",
+    "Revenue",
+    "Profit"
+  ],
+  "column_profiles": {
+    "Order ID": {
+      "data_type": "object",
+      "missing_values": 0,
+      "missing_percentage": 0.0,
+      "unique_values": 10
+    },
+    "Order Date": {
+      "data_type": "object",
+      "missing_values": 0,
+      "missing_percentage": 0.0,
+      "unique_values": 10
+    },
+    "Product": {
+      "data_type": "object",
+      "missing_values": 0,
+      "missing_percentage": 0.0,
+      "unique_values": 4
+    },
+    "Category": {
+      "data_type": "object",
+      "missing_values": 0,
+      "missing_percentage": 0.0,
+      "unique_values": 2
+    },
+    "Region": {
+      "data_type": "object",
+      "missing_values": 0,
+      "missing_percentage": 0.0,
+      "unique_values": 4
+    },
+    "Revenue": {
+      "data_type": "int64",
+      "missing_values": 0,
+      "missing_percentage": 0.0,
+      "unique_values": 10
+    },
+    "Profit": {
+      "data_type": "int64",
+      "missing_values": 0,
+      "missing_percentage": 0.0,
+      "unique_values": 10
+    }
+  },
+  "exact_duplicate_rows": 0,
+  "normalized_duplicate_rows": 0,
+  "total_missing_values": 0,
+  "numeric_summary": {
+    "Revenue": {
+      "count": 10,
+      "sum": 281000.0,
+      "min": 1200.0,
+      "max": 62000.0,
+      "mean": 28100.0,
+      "median": 19000.0
+    },
+    "Profit": {
+      "count": 10,
+      "sum": 59100.0,
+      "min": 400.0,
+      "max": 13500.0,
+      "mean": 5910.0,
+      "median": 3850.0
+    }
+  },
+  "warnings": []
+}

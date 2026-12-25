@@ -1,0 +1,45 @@
+{
+  "dataset": {
+    "file_name": "sample_sales.csv",
+    "rows": 10,
+    "columns": 7,
+    "missing_values": 0,
+    "exact_duplicate_rows": 0,
+    "normalized_duplicate_rows": 0
+  },
+  "business_metrics": {
+    "total_revenue": 281000.0,
+    "total_profit": 59100.0,
+    "profit_margin_percentage": 21.03,
+    "total_orders": 10
+  },
+  "top_products": [
+    {
+      "product": "Laptop",
+      "revenue": 235000.0
+    },
+    {
+      "product": "Monitor",
+      "revenue": 38000.0
+    },
+    {
+      "product": "Keyboard",
+      "revenue": 5300.0
+    },
+    {
+      "product": "Mouse",
+      "revenue": 2700.0
+    }
+  ],
+  "revenue_by_region": {
+    "West": 93000.0,
+    "South": 64700.0,
+    "East": 62800.0,
+    "North": 60500.0
+  },
+  "revenue_by_category": {
+    "Electronics": 273000.0,
+    "Accessories": 8000.0
+  },
+  "warnings": []
+}

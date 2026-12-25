@@ -1,0 +1,11 @@
+Order ID,Order Date,Product,Category,Region,Revenue,Profit
+ORD001,2026-01-05,Laptop,Electronics,West,55000,11000
+ORD002,2026-01-07,Mouse,Accessories,South,1200,400
+ORD003,2026-01-10,Keyboard,Accessories,North,2500,700
+ORD004,2026-01-15,Laptop,Electronics,East,60000,12500
+ORD005,2026-01-20,Monitor,Electronics,West,18000,3500
+ORD006,2026-02-02,Mouse,Accessories,South,1500,500
+ORD007,2026-02-08,Laptop,Electronics,North,58000,12000
+ORD008,2026-02-12,Keyboard,Accessories,East,2800,800
+ORD009,2026-02-18,Monitor,Electronics,West,20000,4200
+ORD010,2026-02-25,Laptop,Electronics,South,62000,13500
